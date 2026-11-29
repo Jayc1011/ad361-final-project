@@ -1,75 +1,21 @@
-# React + TypeScript + Vite
+# AD361 Final Project — React Counter Application Testing
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Project Overview
+A lightweight React and TypeScript state-management counter application built with Vite. The application renders the current numeric count and provides interactive controls to increment, decrement, and reset the state.
 
-Currently, two official plugins are available:
+## Technologies Used
+- **Frontend Framework:** React 19 + TypeScript
+- **Build Tool:** Vite
+- **Static Analysis:** ESLint
+- **Automated Testing & Coverage:** Jest + React Testing Library
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features Under Test
+1. **Initial State Rendering:** Displays the default count (`Count: 0`) upon initial mount.
+2. **Increment Control:** Increases the displayed count by `1` per click event.
+3. **Decrement Control:** Decreases the displayed count by `1` per click event.
+4. **Reset Control:** Restores the displayed count back to `0` from any positive or negative state.
+5. **Sequential State Transitions:** Handles rapid or multi-step click sequences across all three controls.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
-
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
+## Team Members & Collaboration
+- **Jeremy Clements (`@Jayc1011`)** — Test Plan, Static Testing, Core White-Box Tests, Defect Remediation
+- **Evelyn Bushell (`@Eveybushell`)** — Black-Box Design & Execution, Edge-Case White-Box Tests, AI-Assisted Testing Log
