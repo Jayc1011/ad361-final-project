@@ -13,7 +13,7 @@
 | **BB-01** | BVA | Activate `handleDecrement` 3x and check value is 0 | Renders `Count: 0` | **PASS** |
 | **BB-02** | BVA | Activate `handleIncrement` 1x, then `handleDecrement` 2x | Renders `Count: 1`, then `Count: 0`, then stays `Count: 0` | **PASS** |
 | **BB-03** | BVA | Activate `handleIncrement` 50x, then activate `handleReset` 1x | Renders `Count: 50`, then `Count: 0` | **PASS** |
-| **BB-04** | State Transition | activate `handleIncrement` 1x from initial state of 0 | Renders `Count: 0` | **PASS** |
+| **BB-04** | State Transition | activate `handleReset` 1x from initial state of 0 | Renders `Count: 0` | **PASS** |
 | **BB-05** | State Transition | Activate `handleIncrement` 2x, `handleReset` 1x, then `handleIncrement` 1x | Renders `Count: 0` after reset, then `Count: 1` | **PASS** |
 | **BB-06** | State Transition | Activate `handleIncrement` 1x, `handleIncrement` 2x, `handleDecrement` 1x | Renders `Count: 2` | **PASS** |
 
